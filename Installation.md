@@ -1,4 +1,3 @@
-# Installation
 The following process assumes that [Docker Engine](https://www.docker.com/docker-engine) and [Docker Compose](https://docs.docker.com/compose/) are correctly installed.
 Otherwise, you should have a look to the [installation documentation](https://docs.docker.com/engine/installation/) before proceeding further. This is the only thing required in addition of a terminal.
 
@@ -42,7 +41,7 @@ Multiple things are shared between the host and the container to make the local 
 * `./php/conf.d/custom.ini:/usr/local/etc/php/conf.d/custom.ini:ro` means that the `custom.ini` file will be used by PHP as a configuration file. And it allows to customize the PHP settings.
 * `~/.ssh:/root/.ssh:ro` means that your `.ssh` directory located on your host will be shared (in read-only) with the `php` container. If you don't plan to use Composer within the container, you can safely remove this line.
 
-When starting a new project, the only _mandatory_ thing is the virtual host creation in `custom.conf`.
+When starting a new project, the only thing to do is the virtual host creation in `custom.conf`.
 
 ## Start the environment
 ```bash
