@@ -12,7 +12,7 @@ Pay attention to the name of the directory where you are cloning the project: it
 It's also possible to download it as a [ZIP archive](https://github.com/EmakinaFR/docker-magento2/archive/master.zip). 
 
 ## Configure the environment
-Several environment variables are available to let you customize the environment. If nothing is defined prior to the environment starting, these values will be used. To edit them, have a look to the file `docker-env.dist`. 
+Several environment variables are available to let you customize the environment. If nothing is defined prior to the environment starting, these values will be used. To edit them, have a look to the file `.env.dist` and make a copy called `.env`.
 
 Don't forget that the environment needs to be rebuilt when an environment variable is modified.
 ```
