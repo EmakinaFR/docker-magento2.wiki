@@ -1,7 +1,7 @@
 The following process assumes that [Docker Engine](https://www.docker.com/docker-engine) and [Docker Compose](https://docs.docker.com/compose/) are correctly installed.
 Otherwise, you should have a look to the [installation documentation](https://docs.docker.com/engine/installation/) before proceeding further. This is the only thing required in addition of a terminal.
 
-_For better performances with Magento2 on macOS, we suggest you to also install [Docker Machine NFS](https://github.com/adlogix/docker-machine-nfs). It adds some complexity as you are forced to use Docker Machine, but it definitely worth it._
+> For better performances with Magento2 on macOS, we suggest you to also install [Docker Machine NFS](https://github.com/adlogix/docker-machine-nfs). It adds some complexity as you are forced to use Docker Machine, but it definitely worth it.
 
 ## Clone the repository
 ```bash
