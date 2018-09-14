@@ -7,7 +7,7 @@ In general, there are two ways to play with Docker on a project.
 
 > Can we have the advantages of both sides without the disadvantages? Yes!
 
-## Overview
+## Structure
 The concept is rather simple as you will see in the chart below.
 
 ![Filesystem overview](https://github.com/EmakinaFR/docker-magento2/blob/feature/refactoring/docs/filesystem.png "Filesystem")
