@@ -3,9 +3,9 @@ A [Makefile](https://github.com/EmakinaFR/docker-magento2/blob/master/Makefile) 
 To avoid having to move to execute the right file, you can include the Makefile located in your environment directory in the Makefile located inside your project directory. Here is an example based on the structure described in the [Before installation](https://github.com/EmakinaFR/docker-magento2/wiki/Before-the-installation) page.
 
 ```
-───────┬──────────────────────────────────────────────────────────────────────────────────────────────────────────
+───────┼───────────────────────────────────────────────────────────────────────
        │ File: ~/www/myproject/Makefile
-───────┼──────────────────────────────────────────────────────────────────────────────────────────────────────────
+───────┼───────────────────────────────────────────────────────────────────────
    1   │ # Project specific variables
    2   │ DOCKER_PATH = $(HOME)/docker/magento2
    3   │ PROJECT_PATH = /var/www/myproject
