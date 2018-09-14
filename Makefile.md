@@ -3,17 +3,18 @@ A [Makefile](https://github.com/EmakinaFR/docker-magento2/blob/master/Makefile) 
 To avoid having to move to execute the right file, you can include the Makefile located in your environment directory in the Makefile located inside your project directory. Here is an example based on the structure described in the [Before installation](https://github.com/EmakinaFR/docker-magento2/wiki/Before-the-installation) page.
 
 ```
-$ cat ~/www/myproject
-
-# Project specific variables
-DOCKER_PATH = $(HOME)/docker/magento2
-PROJECT_PATH = /var/www/myproject
-
-# Retrieve the Makefile used to manage the Docker environment
-export COMPOSE_FILE = $(DOCKER_PATH)/docker-compose.yml
-include $(DOCKER_PATH)/Makefile
-
-[...]
+───────┬──────────────────────────────────────────────────────────────────────────────────────────────────────────
+       │ File: ~/www/myproject/Makefile
+───────┼──────────────────────────────────────────────────────────────────────────────────────────────────────────
+   1   │ # Project specific variables
+   2   │ DOCKER_PATH = $(HOME)/docker/magento2
+   3   │ PROJECT_PATH = /var/www/myproject
+   4   │
+   5   │ # Retrieve the Makefile used to manage the Docker environment
+   6   │ export COMPOSE_FILE = $(DOCKER_PATH)/docker-compose.yml
+   7   │ include $(DOCKER_PATH)/Makefile
+   8   │
+   9   │ [...]
 ```
 
 With this structure, you can execute the environment targets like `start` or `php` directly from your project without adding the environment in your repository. And of course, you can also add your custom targets!
