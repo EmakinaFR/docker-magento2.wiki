@@ -16,4 +16,4 @@ The concept is rather simple as you will see in the chart below.
 * Each of these repositories has a specific `Makefile` that provides several useful commands to simplify the management in its context (environment or project).
 * The `Makefile` located into the project directory **includes** the `Makefile` located in the environment directory. Which allows to manage Docker along the project with a single window in your terminal.
 
-You will find further technical details in the following pages.
+You will find further technical details in the [following pages](https://github.com/EmakinaFR/docker-magento2/wiki/Makefile).
