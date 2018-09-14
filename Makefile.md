@@ -1,6 +1,6 @@
 A [Makefile](https://github.com/EmakinaFR/docker-magento2/blob/master/Makefile) is present in the repository to facilitate the usage of the Docker environment. In order to use it, you have to be in its directory. But as this file is quite useful and since we are often using the same commands all day, it's possible that you have also a `Makefile` in your project.  
 
-To avoid having to move to execute the right file, you can **include the Makefile located in your environment directory in the Makefile located inside your project directory**. Here is an example based on the structure described in the [Before installation](https://github.com/EmakinaFR/docker-magento2/wiki/Before-the-installation) page.
+To avoid having to move to execute the right file, you can include the Makefile located in your environment directory in the Makefile located inside your project directory. Here is an example based on the structure described in the [Before installation](https://github.com/EmakinaFR/docker-magento2/wiki/Before-the-installation) page.
 
 ```
 $ cat ~/www/myproject
