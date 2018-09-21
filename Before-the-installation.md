@@ -10,7 +10,7 @@ In general, there are two ways to play with Docker on a project.
 ## Structure
 The concept is rather simple as you will see in the chart below.
 
-![Filesystem overview](https://github.com/EmakinaFR/docker-magento2/blob/feature/refactoring/docs/filesystem.png "Filesystem")
+![Filesystem overview](https://github.com/EmakinaFR/docker-magento2/blob/master/docs/filesystem.png "Filesystem")
 
 * The environment description and the project are separated into different repositories and locally cloned into different directories.
 * Each of these repositories has a specific `Makefile` that provides several useful commands to simplify the management in its context (environment or project).
