@@ -2,7 +2,7 @@ This repository allows the creation of a Docker environment that meets
 [Magento2](http://devdocs.magento.com/guides/v2.2/install-gde/system-requirements-tech.html) requirements.
 
 ## Architecture
-![Architecture overview](https://github.com/EmakinaFR/docker-magento2/blob/feature/refactoring/docs/architecture.png "Architecture")
+![Architecture overview](https://github.com/EmakinaFR/docker-magento2/blob/master/docs/architecture.png "Architecture")
 
 ## Services
 * `apache`: [httpd:2.4-alpine](https://github.com/EmakinaFR/docker-magento2/blob/master/apache/Dockerfile) custom image with Apache 2.4 (web server).
