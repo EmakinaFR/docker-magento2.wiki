@@ -21,6 +21,11 @@ An example configuration for Nginx is available in `nginx/servers/magento.conf`.
 
 ### PHP configuration
 The `php/conf.d/custom.ini` file describes the custom configuration that will be used by PHP. You can edit it as you want, but any change will be reverted when the environment will be updated.
+
+***
+
+**When you edit a configuration file (either PHP or Nginx), you have to restart your environment to let the services refresh their configuration.**
+
 ## Start the environment
 ```bash
 $ make start
