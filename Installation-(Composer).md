@@ -41,3 +41,10 @@ The `php/conf.d/custom.ini` file describes the custom configuration that will be
 ***
 
 **When you edit a configuration file, you have to restart your environment to let the services refresh their configuration.**
+
+## Start the environment
+```bash
+$ make start
+```
+**That's all!** :rocket:  
+If your hosts file is already updated, you can now access the custom virtual host with HTTPS.
