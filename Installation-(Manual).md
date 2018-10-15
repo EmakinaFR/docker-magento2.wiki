@@ -14,7 +14,7 @@ It's also possible to download it as a [ZIP archive](https://github.com/EmakinaF
 ## Customize the configuration
 
 ### Environment variables
-Multiple environment variables are described inside the `.env` file.  There is a dedicated page about this subject.  
+Multiple environment variables are described inside the `.env` file.  There is a [dedicated page](https://github.com/EmakinaFR/docker-magento2/wiki/Environment-variables) about this subject.  
 
 ### Nginx servers
 An example configuration for Nginx is available in `nginx/servers/magento.conf`. You can describe your own in `nginx/servers/custom.conf` Your changes won't be reverted by an environment update.
