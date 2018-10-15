@@ -1,5 +1,7 @@
 ### Navigation 
 1. [Overview](https://github.com/EmakinaFR/docker-magento2/wiki)
 2. [Before the installation](https://github.com/EmakinaFR/docker-magento2/wiki/Before-the-installation)
-3. [Installation (manual)](https://github.com/EmakinaFR/docker-magento2/wiki/Installation)
+3. Installation
+    1. [Composer](https://github.com/EmakinaFR/docker-magento2/wiki/Installation-(Composer))
+    2. [Manual](https://github.com/EmakinaFR/docker-magento2/wiki/Installation-(manual))
 4. [Makefile](https://github.com/EmakinaFR/docker-magento2/wiki/Makefile)
