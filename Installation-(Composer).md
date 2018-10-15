@@ -40,7 +40,7 @@ The `php/conf.d/custom.ini` file describes the custom configuration that will be
 
 ***
 
-**When you edit a configuration file, you have to restart your environment to let the services refresh their configuration.**
+**When you edit a configuration file (either PHP or Nginx), you have to restart your environment to let the services refresh their configuration.**
 
 ## Start the environment
 ```bash
