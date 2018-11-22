@@ -9,7 +9,7 @@ This Docker environment is available as a Composer package, and thus, can be ret
 ### Add the package to development requirements
 To add the environment as a development requirement, just type the following commands inside your project directory.
 ```
-$ composer require --dev emakinafr/docker-magento2:dev-master
+$ composer require --dev emakinafr/docker-magento2
 $ composer exec docker-local-install
 ```
 The second command will copy several files in your project so that you can customize the environment without modifying vendor files. If you are curious about what is performed, you can check the source code of the script [here](https://github.com/EmakinaFR/docker-magento2/blob/master/bin/docker-local-install).
