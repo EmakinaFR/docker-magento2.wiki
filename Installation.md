@@ -4,7 +4,7 @@ Otherwise, you should have a look to the [installation documentation](https://do
 > For better performances with Magento2 on macOS, we suggest you to also install [Docker Machine NFS](https://github.com/adlogix/docker-machine-nfs). It adds some complexity as you are forced to use Docker Machine, but it definitely worth it.
 
 ## Installation
-This Docker environment is available as a Composer package, and thus, can be retrieved like a PHP dependency. The installation process is composed of two steps: the addition of auto-scripts, and the addition of the package.
+This Docker environment is available as a Composer package, and thus, can be retrieved like a PHP dependency.
 
 ### Add the package to development requirements
 To add the environment as a development requirement, just type the following commands inside your project directory.
