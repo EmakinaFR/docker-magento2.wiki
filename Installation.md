@@ -28,6 +28,8 @@ A default Nginx configuration is installed at `docker/local/nginx.conf`. You are
 ***
 
 ## Start the environment
+> Be sure to have a `docker/local/.env` file before starting the environment. Otherwise you will receive an error saying that the file is missing. 😉 
+
 ```bash
 $ make start
 ```
