@@ -32,4 +32,5 @@ A default Nginx configuration is installed at `docker/local/nginx.conf`. You are
 $ make start
 ```
 **That's all!** :rocket:  
-If your hosts file is already updated, you can now access the custom virtual host with HTTPS.
+
+If your hosts file is already updated, you can now access the custom virtual host with HTTPS (https://www.magento.localhost/ by default).
