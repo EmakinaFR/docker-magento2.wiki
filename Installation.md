@@ -7,9 +7,14 @@ This Docker environment is available as a Composer package, and thus, can be ret
 ### Add the package to development requirements
 To add the environment as a development requirement, just type the following commands inside your project directory.
 ```
-$ composer require --dev emakinafr/docker-magento2
-$ composer exec docker-local-install
-$ cp docker/local/.env.dist docker/local/.env
+# Add the package to your development dependencies
+composer require --dev emakinafr/docker-magento2
+
+# Move several configuration files into your projet directory
+composer exec docker-local-install
+
+# Create the file where environment variables will be defined
+cp docker/local/.env.dist docker/local/.env
 ```
 The second command will copy several files in your project so that you can customize the environment without modifying vendor files. If you are curious about what is performed, you can check the source code of the script [here](https://github.com/EmakinaFR/docker-magento2/blob/master/bin/docker-local-install).
 
@@ -29,8 +34,14 @@ A default Nginx configuration is installed at `docker/local/nginx.conf`. You are
 ## Start the environment
 
 ```bash
-$ make start
+# Start the environment
+make start
+
+# Copy project files in the "app" volume
+# This step is required only when the environment is created,
+# and when dependencies are updated. It takes several minutes, so don't abort the process before the end.
+make copy-in
 ```
-**That's all!** :rocket:  
+**That's all, you're done!** :rocket:  
 
 If your hosts file is already updated, you can now access the custom virtual host with HTTPS (https://www.magento.localhost/ by default).
