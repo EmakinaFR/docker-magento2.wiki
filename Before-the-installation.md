@@ -5,11 +5,9 @@ In general, there are two ways to play with Docker on a project.
 1. Place everything in the same repository. It will be easier to have something tightly coupled and all project members will be able to follow changes at the infrastructure level without having to check another repository. But if you have multiple projects running on the same technology, it can be painful to roll out a change on all those projects.
 2. Separate the environment description and the project into different repositories. If you change something on the environment repository, it can be quickly roll out on all your projects. But it will be more difficult to have something tightly coupled since the reference must be the most generic possible to allow the usage on different projects.
 
-> Can we have the advantages of both sides without the disadvantages? Yes!
+**But it's possible to take advantage of both solutions by using the inheritance!**
 
 ## Structure
-The concept is rather simple as you will see in the chart below.
-
 ![Filesystem overview](https://github.com/EmakinaFR/docker-magento2/blob/master/docs/filesystem.png "Filesystem")
 
 * The environment description and the project are separated into different repositories and locally cloned into different directories.
