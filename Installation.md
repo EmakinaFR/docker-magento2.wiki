@@ -38,8 +38,9 @@ A default Nginx configuration is installed at `docker/local/nginx.conf`. You are
 make start
 
 # Copy project files in the "app" volume
-# This step is required only when the environment is created, and when dependencies are updated.
-# It takes several minutes, so don't abort the process before the end.
+# This step is required only when the environment is created, and when
+# dependencies are updated. It takes several minutes, so don't abort
+# the process before the end.
 make copy-in
 ```
 **That's all, you're done!** :rocket:  
