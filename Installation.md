@@ -2,10 +2,17 @@ The following process assumes that [Docker Engine](https://www.docker.com/docker
 Otherwise, you should have a look to the [installation documentation](https://docs.docker.com/engine/installation/) before proceeding further. This is the only thing required in addition of a terminal.
 
 ## Installation
-This Docker environment is available as a Composer package, and thus, can be retrieved like a PHP dependency.
+Several system dependencies are required to run the environment.
+```
+gem install docker-sync
+
+brew install unison
+brew install eugenmayer/dockersync/unox
+brew install rsync
+```
 
 ### Add the package to development requirements
-To add the environment as a development requirement, just type the following commands inside your project directory.
+This Docker environment is available as a Composer package, and thus, can be retrieved like a PHP dependency. To add the environment as a development requirement, just type the following commands inside your project directory.
 ```
 # Add the package to your development dependencies
 composer require --dev emakinafr/docker-magento2
@@ -36,11 +43,6 @@ A default Nginx configuration is installed at `docker/local/nginx.conf`. You are
 ```bash
 # Start the environment
 make start
-
-# Copy project files in the "app" volume
-# This step is required only when the environment is created, and when dependencies
-# are updated. It takes several minutes, so don't abort the process before the end.
-make copy-in
 ```
 **That's all, you're done!** :rocket:  
 
