@@ -4,3 +4,4 @@
 3. [Installation](https://github.com/EmakinaFR/docker-magento2/wiki/Installation)
 4. [Environment variables](https://github.com/EmakinaFR/docker-magento2/wiki/Environment-variables)
 5. [Makefile](https://github.com/EmakinaFR/docker-magento2/wiki/Makefile)
+6. [Troubleshooting](https://github.com/EmakinaFR/docker-magento2/wiki/Troubleshooting)
