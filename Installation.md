@@ -11,16 +11,6 @@ brew install eugenmayer/dockersync/unox
 brew install rsync
 ```
 
-If you face the issue `You don't have write permissions for the /Library/Ruby/Gems/2.3.0 directory.`, run the following commands:
-```
-brew install ruby 
-
-echo '# Install Ruby Gems to ~/gems' >> ~/.bash_profile
-echo 'export GEM_HOME=$HOME/gems' >> ~/.bash_profile
-echo 'export PATH=$HOME/gems/bin:$PATH' >> ~/.bash_profile
-source ~/.bash_profile
-```
-
 ### Add the package to development requirements
 This Docker environment is available as a Composer package, and thus, can be retrieved like a PHP dependency. To add the environment as a development requirement, just type the following commands inside your project directory.
 ```
