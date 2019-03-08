@@ -4,7 +4,8 @@ This is a common problem when using the default Ruby installation provided with 
 ```
 brew install ruby 
 
-echo 'export PATH="/usr/local/opt/ruby/bin:/usr/local/lib/ruby/gems/2.6.0/bin:$PATH"' >> ~/.bash_profile
+echo 'export GEM_HOME="$HOME/.gem"' >> ~/.bash_profile
+echo 'export PATH="/usr/local/opt/ruby/bin:$HOME/.gem/bin:$PATH"' >> ~/.bash_profile
 source ~/.bash_profile
 ```
 
