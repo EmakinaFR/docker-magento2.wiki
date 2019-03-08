@@ -15,10 +15,10 @@ If you face the issue `You don't have write permissions for the /Library/Ruby/Ge
 ```
 brew install ruby 
 
-echo '# Install Ruby Gems to ~/gems' >> ~/.bashrc
-echo 'export GEM_HOME=$HOME/gems' >> ~/.bashrc
-echo 'export PATH=$HOME/gems/bin:$PATH' >> ~/.bashrc
-source ~/.bashrc
+echo '# Install Ruby Gems to ~/gems' >> ~/.bash_profile
+echo 'export GEM_HOME=$HOME/gems' >> ~/.bash_profile
+echo 'export PATH=$HOME/gems/bin:$PATH' >> ~/.bash_profile
+source ~/.bash_profile
 ```
 
 ### Add the package to development requirements
