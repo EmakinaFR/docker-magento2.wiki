@@ -2,13 +2,9 @@ The following process assumes that [Docker Engine](https://www.docker.com/docker
 Otherwise, you should have a look to the [installation documentation](https://docs.docker.com/engine/installation/) before proceeding further. This is the only thing required in addition of a terminal.
 
 ## Installation
-Several system dependencies are required to run the environment.
+Only one dependency is required to run the environment.
 ```
-gem install docker-sync
-
-brew install unison
-brew install eugenmayer/dockersync/unox
-brew install rsync
+brew install havoc-io/mutagen/mutagen
 ```
 
 ### Add the package to development requirements
