@@ -13,7 +13,7 @@ This Docker environment is available as a Composer package, and thus, can be ret
 # Add the package to your development dependencies
 composer require --dev emakinafr/docker-magento2
 
-# Move several configuration files into your projet directory
+# Move several configuration files into your project directory
 composer exec docker-local-install
 
 # Create the file where environment variables will be defined
