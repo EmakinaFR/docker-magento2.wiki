@@ -7,12 +7,12 @@ Only one dependency is required to run the environment.
 brew install havoc-io/mutagen/mutagen
 ```
 
-If you want that mutagen automatically starts with your system : 
+If you want that mutagen automatically starts with your system: 
 ```
 mutagen daemon register
 ```
 
-You can also start is manually :
+You can also start it manually:
 ```
 mutagen daemon start
 ```
