@@ -7,6 +7,16 @@ Only one dependency is required to run the environment.
 brew install havoc-io/mutagen/mutagen
 ```
 
+If you want that mutagen automatically starts with your system : 
+```
+mutagen daemon register
+```
+
+You can also start is manually :
+```
+mutagen daemon start
+```
+
 ### Add the package to development requirements
 This Docker environment is available as a Composer package, and thus, can be retrieved like a PHP dependency. To add the environment as a development requirement, just type the following commands inside your project directory.
 ```
