@@ -1,8 +1,17 @@
 ## Environment variables
-Multiple environment variables are described inside the `docker/local/.env.dist` file. They have a crucial role because a lot of features depend on them. Copy the `docker/local/.env.dist` file as `docker/local/.env` if you want to start with default settings. Here are more details.
+Multiple environment variables are described inside the `docker/local/.env` file. They have a crucial role because a lot of features depend on them. Edit the `docker/local/.env` file with your needs.
 
 ### DOCKER_PHP_IMAGE
-Defines which image will be used for the `php` container. There are three possible values: `magento2_php`, `magento2_php_blackfire` or `magento2_php_xdebug`. And the last one is the default.
+Defines which image will be used for the `php` container : 8.1, 8.0, 7.4...
+
+### DOCKER_MYSQL_IMAGE
+Defines which image will be used for the `mysql` container.
+
+### DOCKER_ELASTICSEARCH_IMAGE
+Defines which image will be used for the `elasticsearch` container.
+
+### DOCKER_REDIS_IMAGE
+Defines which image will be used for the `redis` container.
 
 ### BLACKFIRE_*
 Defines the credentials needed to locally profile your application. You'll find more details in the [official documentation](https://blackfire.io/docs/integrations/docker).
