@@ -25,9 +25,6 @@ composer require --dev emakinafr/docker-magento2
 
 # Move several configuration files into your project directory
 composer exec docker-local-install
-
-# Create the file where environment variables will be defined
-cp docker/local/.env.dist docker/local/.env
 ```
 The second command will copy several files in your project so that you can customize the environment without modifying vendor files. If you are curious about what is performed, you can check the source code of the script [here](https://github.com/EmakinaFR/docker-magento2/blob/master/bin/docker-local-install).
 
