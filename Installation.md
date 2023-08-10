@@ -1,23 +1,8 @@
 The following process assumes that [Docker Engine](https://www.docker.com/docker-engine) and [Docker Compose](https://docs.docker.com/compose/) are correctly installed.
-Otherwise, you should have a look to the [installation documentation](https://docs.docker.com/engine/installation/) before proceeding further. This is the only thing required in addition of a terminal.
+Otherwise, you should have a look to the [installation documentation](https://docs.docker.com/engine/installation/) before proceeding further. For MacOS users, we recommand using [OrbStack](https://orbstack.dev). This is the only thing required in addition of a terminal.
 
 ## Installation
-Only one dependency is required to run the environment.
-```
-brew install havoc-io/mutagen/mutagen
-```
-
-If you want that mutagen automatically starts with your system: 
-```
-mutagen daemon register
-```
-
-You can also start it manually:
-```
-mutagen daemon start
-```
-
-### Add the package to development requirements
+## Add the package to development requirements
 This Docker environment is available as a Composer package, and thus, can be retrieved like a PHP dependency. To add the environment as a development requirement, just type the following commands inside your project directory.
 ```
 # Add the package to your development dependencies
